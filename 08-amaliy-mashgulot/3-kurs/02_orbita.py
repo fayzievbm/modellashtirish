@@ -1,0 +1,43 @@
+"""8-amaliy mashg‘ulot, 2-misol. Siklik koordinata va samarali potensial.
+
+Kirish x — impuls momenti. Natija — muvozanat radiusi.
+Python 3 standart kutubxonasi yetarli.
+"""
+
+
+def F(u, x):
+    return 2*u+u**3-x**2/u**3
+
+
+def tenglama(x, n=55):
+    """Ishora almashadigan oraliqni ikkiga bo‘lish."""
+    a, b = 0.2,4
+    if F(a, x) * F(b, x) > 0:
+        raise ValueError("Ildiz uchun boshqa oraliq tanlang")
+    for _ in range(n):
+        c = (a + b) / 2
+        if F(a, x) * F(c, x) <= 0:
+            b = c
+        else:
+            a = c
+    return (a + b) / 2
+
+
+def hisobla(x):
+    return tenglama(x)
+
+
+def tekshir(x):
+    u = hisobla(x)
+    print("Tenglama qoldig‘i:", F(u, x))
+    print("10 va 20 qadam:", tenglama(x, 10), tenglama(x, 20))
+
+
+if __name__ == "__main__":
+    x = 4
+    print(f"Impuls momenti: {x:g}")
+    print(f"Muvozanat radiusi: {hisobla(x):.10g}")
+    tekshir(x)
+    print("\nImpuls momenti  |  Muvozanat radiusi")
+    for qiymat in [1, 2, 3, 4, 5, 6, 7]:
+        print(f"{qiymat:12g}  {hisobla(qiymat):16.10g}")

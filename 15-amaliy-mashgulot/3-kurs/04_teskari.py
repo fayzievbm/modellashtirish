@@ -3,16 +3,24 @@
 Kirish x — qoldiq ulush. Natija — vaqt doimiysi, s.
 Python 3 standart kutubxonasi yetarli.
 """
-from math import exp
+import math
 
 
 def F(u, x):
-    return exp(-6/u)-x
+    return math.exp(-6/u)-x
 
 
 def tenglama(x, n=55):
     """Ishora almashadigan oraliqni ikkiga bo‘lish."""
-    a, b = 0.5,25
+    if not isinstance(n, int) or n < 0:
+        raise ValueError("Ikkiga bo‘lishlar soni nomanfiy butun son bo‘lsin.")
+    if not 0 < x < 1:
+        raise ValueError("Qoldiq ulush 0 va 1 orasida bo‘lishi kerak.")
+    a, b = 0.5, 25
+    while F(a, x) > 0:
+        a /= 2
+    while F(b, x) < 0:
+        b *= 2
     if F(a, x) * F(b, x) > 0:
         raise ValueError("Ildiz uchun boshqa oraliq tanlang")
     for _ in range(n):
@@ -30,8 +38,9 @@ def hisobla(x):
 
 def tekshir(x):
     u = hisobla(x)
-    print("Tenglama qoldig‘i:", F(u, x))
-    print("10 va 20 qadam:", tenglama(x, 10), tenglama(x, 20))
+    print(f"Tenglama qoldig‘i F(u, x) = {F(u, x):.4g}")
+    print(f"Ikkiga bo‘lish usuli, u₁₀ = {tenglama(x, 10):.10g}, u₂₀ = {tenglama(x, 20):.12g}")
+    print(f"Logarifmik formuladan vaqt doimiysi (s) = {-6 / math.log(x):.10g}")
 
 
 if __name__ == "__main__":

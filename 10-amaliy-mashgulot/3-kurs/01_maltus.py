@@ -3,6 +3,7 @@
 Kirish x — vaqt, yil. Natija — sonning logarifmi.
 Python 3 standart kutubxonasi yetarli.
 """
+import math
 
 
 DATA = [(0,4.60),(1,4.73),(2,4.78),(3,4.94),(4,5.01)]
@@ -27,10 +28,14 @@ def hisobla(x):
 
 
 def tekshir(x):
-    print("a va b:", mosla(DATA))
-    r = [v-hisobla(t) for t, v in DATA]
-    print("Qoldiqlar:", r)
-    print("Qoldiqlar kvadratlari yig‘indisi:", sum(i*i for i in r))
+    a, b = mosla(DATA)
+    r = [v - hisobla(t) for t, v in DATA]
+    print(f"Eng kichik kvadratlar usuli. a = {a:.10g}, b = {b:.10g}")
+    print(f"Maltus koeffitsiyenti (1/yil) = {b:.10g}")
+    print(f"Bir yildagi nisbiy o‘sish = {100 * math.expm1(b):.4f}%")
+    print("Qoldiqlar:", [round(v, 10) for v in r])
+    print(f"Qoldiqlar kvadratlari yig‘indisi = {sum(v*v for v in r):.10g}")
+    print(f"Normal tenglamalar qoldiqlari = {sum(r):.3g}, {sum(belgi(t)*e for (t, _), e in zip(DATA, r)):.3g}")
 
 
 if __name__ == "__main__":

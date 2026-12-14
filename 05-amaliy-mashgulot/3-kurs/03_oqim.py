@@ -1,19 +1,23 @@
 """5-amaliy mashg‘ulot, 3-misol. Taqsimlangan tezlik va impuls oqimi.
 
-Kirish x — profil darajasi. Natija — impuls oqimi, n.
+Kirish x — profil darajasi. Natija — impuls oqimi, N.
 Python 3 standart kutubxonasi yetarli.
 """
-from math import pi
+import math
 
 
 def f(t, x):
-    return 2*pi*1000*.02**2*9*t*(1-t**x)**2
+    return 2*math.pi*1000*.02**2*9*t*(1-t**x)**2
 
 
 def integral(x, n=256, usul="Simpson"):
+    if x <= 0:
+        raise ValueError("Profil darajasi musbat bo‘lishi kerak.")
     a, b = 0,1
-    if n <= 0 or n % 2:
-        raise ValueError("Juft va musbat n tanlang")
+    if usul not in ("Simpson", "T", "Trapetsiya"):
+        raise ValueError("Usul sifatida Simpson yoki T (trapetsiya) ni tanlang.")
+    if not isinstance(n, int) or n <= 0 or (usul == "Simpson" and n % 2):
+        raise ValueError("n musbat butun son bo‘lsin. Simpson usuli uchun juft n zarur.")
     h = (b-a)/n
     s = f(a, x) + f(b, x)
     for k in range(1, n):
@@ -27,8 +31,14 @@ def hisobla(x):
 
 
 def tekshir(x):
-    for n in (4, 8, 16, 32, 64):
-        print("n, trapetsiya, Simpson:", n, integral(x, n, "T"), integral(x, n))
+    natija = hisobla(x)
+    ortacha = 3 * x / (x + 2)
+    beta = natija / (1000 * math.pi * 0.02**2 * ortacha**2)
+    print(f"O‘rtacha tezlik (m/s) = {ortacha:.10g}, impuls tuzatish koeffitsiyenti = {beta:.10g}")
+    print("n        Trapetsiya          Simpson")
+    for n in (4, 8, 16, 32, 64, 256):
+        print(f"{n:3d}  {integral(x, n, 'T'):16.10g}  {integral(x, n):16.10g}")
+    print(f"Runge bahosi (S₁₆) = {abs(integral(x, 16) - integral(x, 8)) / 15:.6g}")
 
 
 if __name__ == "__main__":

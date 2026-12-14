@@ -3,6 +3,7 @@
 Kirish x — vaqt, s. Natija — tezlik, m/s.
 Python 3 standart kutubxonasi yetarli.
 """
+import math
 
 
 BOSH = 1
@@ -13,6 +14,10 @@ def f(t, u):
 
 
 def yechim(x, n=256, bosh=BOSH, eyler=False):
+    if not isinstance(n, int) or n <= 0:
+        raise ValueError("Qadamlar soni musbat butun son bo‘lsin.")
+    if x < 0:
+        raise ValueError("Yakuniy vaqt manfiy bo‘la olmaydi.")
     u, h = bosh, x/n
     for i in range(n):
         t = i*h
@@ -32,8 +37,15 @@ def hisobla(x):
 
 
 def tekshir(x):
+    u = yechim(x)
+    h, a = x / 8, f(0, BOSH)
+    print(f"u′(0) = {a:.10g}")
+    print(f"Eylerning birinchi qadami, h = {h:g}, u₁ = {BOSH + h*a:.10g}")
+    z = 5 * math.exp(-2 * x)
+    print(f"Aniq tezlik (m/s) = {6 * (7 - z) / (7 + z):.10g}, chegaraviy tezlik 6 m/s")
+    print("n           Eyler        Runge–Kutta")
     for n in (8, 16, 32, 64, 128, 256):
-        print("n, Eyler, RK4:", n, yechim(x, n, eyler=True), yechim(x, n))
+        print(f"{n:3d}  {yechim(x, n, eyler=True):16.10g}  {yechim(x, n):16.10g}")
 
 
 if __name__ == "__main__":

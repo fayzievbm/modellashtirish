@@ -1,6 +1,6 @@
 """12-amaliy mashg‘ulot, 3-misol. Richardson modelida o‘lchovsiz indekslar.
 
-Kirish x — tashqi had. Natija — birinchi indeks.
+Kirish x — tashqi had. Natija — birinchi indeks va ikkinchi indeks.
 Python 3 standart kutubxonasi yetarli.
 """
 
@@ -19,14 +19,17 @@ def yechim(x):
 
 
 def hisobla(x):
+    """Grafikda birinchi komponent ishlatiladi. yechim(x) ikkala qiymatni beradi."""
     return yechim(x)[0]
 
 
 def tekshir(x):
     u, v = yechim(x)
     a, b, c, d, p, q = sistema(x)
-    print("Ikkinchi noma’lum:", v)
-    print("Qoldiqlar:", a*u + b*v - p, c*u + d*v - q)
+    print(f"Ikkinchi indeks: {v:.10g}")
+    print(f"Dinamika matritsasining izi = {-a-d:.10g}, determinanti = {a*d - b*c:.10g}")
+    print(f"D = {a*d-b*c:.10g}, Dᵤ = {p*d-b*q:.10g}, Dᵥ = {a*q-p*c:.10g}")
+    print(f"Tenglamalar qoldiqlari = {a*u+b*v-p:.3g}, {c*u+d*v-q:.3g}")
 
 
 if __name__ == "__main__":

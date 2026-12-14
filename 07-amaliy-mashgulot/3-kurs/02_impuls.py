@@ -1,6 +1,6 @@
 """7-amaliy mashg‘ulot, 2-misol. Vaqt bo‘yicha taqsimlangan kuch impulsi.
 
-Kirish x — so‘nish, 1/s. Natija — impuls, n·s.
+Kirish x — so‘nish, 1/s. Natija — impuls, N·s.
 Python 3 standart kutubxonasi yetarli.
 """
 from math import exp, pi, sin
@@ -12,8 +12,10 @@ def f(t, x):
 
 def integral(x, n=256, usul="Simpson"):
     a, b = 0,2
-    if n <= 0 or n % 2:
-        raise ValueError("Juft va musbat n tanlang")
+    if usul not in ("Simpson", "T", "Trapetsiya"):
+        raise ValueError("Usul sifatida Simpson yoki T (trapetsiya) ni tanlang.")
+    if not isinstance(n, int) or n <= 0 or (usul == "Simpson" and n % 2):
+        raise ValueError("n musbat butun son bo‘lsin. Simpson usuli uchun juft n zarur.")
     h = (b-a)/n
     s = f(a, x) + f(b, x)
     for k in range(1, n):
@@ -27,8 +29,13 @@ def hisobla(x):
 
 
 def tekshir(x):
-    for n in (4, 8, 16, 32, 64):
-        print("n, trapetsiya, Simpson:", n, integral(x, n, "T"), integral(x, n))
+    natija = hisobla(x)
+    aniq = 12 * pi * (1 - exp(-2*x)) / (x*x + pi*pi)
+    print(f"Aniq impuls (N·s) = {aniq:.10g}")
+    print("n        Trapetsiya          Simpson")
+    for n in (4, 8, 16, 32, 64, 256):
+        print(f"{n:3d}  {integral(x, n, 'T'):16.10g}  {integral(x, n):16.10g}")
+    print(f"Runge bahosi (S₁₆) = {abs(integral(x, 16) - integral(x, 8)) / 15:.6g}")
 
 
 if __name__ == "__main__":

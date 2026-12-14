@@ -11,8 +11,8 @@ Jadvaldagi misolni tanlang va tegishli Python faylini yuklab oling. Word faylida
 | [1. Majburiy tebranishning o‘tkinchi rejimi](01_majburiy.py) | Sistemani Runge–Kutta usuli bilan integrallash | Vaqt, s | `1.5` | Siljish, m — -0.06791774 |
 | [2. Ikki yukning normal chastotalari](02_modalar.py) | Oraliqni teng ikkiga bo‘lish | Bog‘lovchi bikrlik, N/m | `4` | Quyi chastota, rad/s — 2.079381 |
 | [3. So‘nish rejimlari chegarasi](03_kritik.py) | Xos qiymatlar | Qarshilik, kg/s | `4` | Spektral abssissa, 1/s — -2 |
-| [4. Notekis tor uchun Reley bahosi](04_tor.py) | Simpson va trapetsiya usullari | Zichlik parametri | `0.6` | Chastota kvadrati, 1/s² — 7.592003 |
-| [5. Kuzatuvlardan so‘nish dekrementi](05_dekrement.py) | Eng kichik kvadratlar | Vaqt, s | `3` | Logarifmik amplituda — 1.697 |
+| [4. Notekis tor uchun Reley bahosi](04_tor.py) | Simpson va trapetsiya usullari | Zichlik parametri | `0.6` | Reley bahosi, 1/s² — 7.592003 |
+| [5. Kuzatuvlardan so‘nish sur’atini baholash](05_dekrement.py) | Eng kichik kvadratlar | Vaqt, s | `3` | Logarifmik amplituda — 1.697 |
 
 ## Ishga tushirish
 

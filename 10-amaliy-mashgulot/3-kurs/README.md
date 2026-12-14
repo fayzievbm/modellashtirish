@@ -11,7 +11,7 @@ Jadvaldagi misolni tanlang va tegishli Python faylini yuklab oling. Word faylida
 | [1. Maltus modelini kuzatuvlarga moslash](01_maltus.py) | Eng kichik kvadratlar | Vaqt, yil | `3` | Sonning logarifmi — 4.915 |
 | [2. Ferxyulst–Pirl modeli va burilish nuqtasi](02_logistika.py) | Eyler va Runge–Kutta usullari | Vaqt, yil | `3` | Kutiladigan son — 226.7803 |
 | [3. Umumlashgan modelda daraja ta’siri](03_umumlashgan.py) | Eyler va Runge–Kutta usullari | Vaqt, yil | `3` | Kutiladigan son — 280.5082 |
-| [4. Uch kuzatuvdan muhit sig‘imini tiklash](04_sigim.py) | Oraliqni teng ikkiga bo‘lish | Oxirgi kuzatuv | `210` | Sig‘im — 450 |
+| [4. Uch kuzatuvdan muhit sig‘imini tiklash](04_sigim.py) | Oraliqni teng ikkiga bo‘lish | Oxirgi kuzatuv | `210` | Sig‘im, bosh — 450 |
 | [5. Diskret logistikada barqarorlik yo‘qolishi](05_diskret.py) | Rekurrent hisob | Yil tartibi | `6` | Kutiladigan son — 488.3137 |
 
 ## Ishga tushirish

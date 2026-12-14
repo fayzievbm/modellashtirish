@@ -3,15 +3,17 @@
 Kirish x — masofa, m. Natija — kesishish joyi, m.
 Python 3 standart kutubxonasi yetarli.
 """
-from math import sqrt
+import math
 
 
 def F(u, x):
-    return u/(2*sqrt(4+u*u))-(x-u)/(3*sqrt(9+(x-u)**2))
+    return u/(2*math.sqrt(4+u*u))-(x-u)/(3*math.sqrt(9+(x-u)**2))
 
 
 def tenglama(x, n=55):
     """Ishora almashadigan oraliqni ikkiga bo‘lish."""
+    if not isinstance(n, int) or n < 0:
+        raise ValueError("Ikkiga bo‘lishlar soni nomanfiy butun son bo‘lsin.")
     a, b = 0,x
     if F(a, x) * F(b, x) > 0:
         raise ValueError("Ildiz uchun boshqa oraliq tanlang")
@@ -30,8 +32,10 @@ def hisobla(x):
 
 def tekshir(x):
     u = hisobla(x)
-    print("Tenglama qoldig‘i:", F(u, x))
-    print("10 va 20 qadam:", tenglama(x, 10), tenglama(x, 20))
+    print(f"Tenglama qoldig‘i F(u, x) = {F(u, x):.4g}")
+    print(f"Ikkiga bo‘lish usuli, u₁₀ = {tenglama(x, 10):.10g}, u₂₀ = {tenglama(x, 20):.12g}")
+    vaqt = math.hypot(2, u) / 2 + math.hypot(3, x - u) / 3
+    print(f"Eng qisqa vaqt (s) = {vaqt:.10g}")
 
 
 if __name__ == "__main__":

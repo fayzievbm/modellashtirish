@@ -12,7 +12,7 @@ Jadvaldagi misolni tanlang va tegishli Python faylini yuklab oling. Word faylida
 | [2. Nochiziqli elastiklik qonunini tiklash](02_prujina.py) | Oraliqni teng ikkiga bo‘lish | Yuk, N | `4` | Siljish, cm — 2.405446 |
 | [3. Zichligi o‘zgaruvchi qatlam bosimi](03_suyuqlik.py) | Simpson va trapetsiya usullari | Chuqurlik, m | `2` | Bosim, kPa — 20.51101 |
 | [4. Ikki jism orasida issiqlik almashinuvi](04_sovish.py) | Sistemani Runge–Kutta usuli bilan integrallash | Vaqt, min | `6` | Birinchi harorat, °C — 46.61196 |
-| [5. Tugun potensiallari va Kirxgof qonuni](05_zanjir.py) | Kramer formulasi va qoldiq | O‘tkazuvchanlik, S | `0.8` | Potensial, V — 2.636364 |
+| [5. Tugun potensiallari va Kirxgof qonuni](05_zanjir.py) | Kramer formulasi va qoldiq | O‘tkazuvchanlik, S | `0.8` | Birinchi potensial, V — 2.636364 |
 
 ## Ishga tushirish
 

@@ -23,8 +23,17 @@ def hisobla(x):
 
 
 def tekshir(x):
-    print("Ketma-ket qiymatlar:", ketma_ketlik(x))
-    print("Boshlang‘ich qiymat 1% oshsa:", ketma_ketlik(x, 2*1.01)[-1])
+    qiymatlar = ketma_ketlik(x)
+    print("Ketma-ket qiymatlar:", [round(u, 10) for u in qiymatlar])
+    # Zanjir qoidasi. Boshlang‘ich qiymatga nisbatan sezgirlik s₀ = 1.
+    sezgirlik = 1.0
+    for u in qiymatlar[:-1]:
+        sezgirlik *= 0.7 - 6 / (1 + u)**2
+    print(f"Boshlang‘ich qiymatga sezgirlik = {sezgirlik:.10g}")
+    print(f"Muvozanatdan og‘ish = {qiymatlar[-1] - 4:.10g}")
+    yangi = ketma_ketlik(x, qiymatlar[0] * 1.01)[-1]
+    print(f"Boshlang‘ich qiymat 1% oshsa, yakuniy qiymat = {yangi:.10g}")
+    print(f"Chiziqli baho = {0.01*qiymatlar[0]*sezgirlik:.10g}, haqiqiy siljish = {yangi - qiymatlar[-1]:.10g}")
 
 
 if __name__ == "__main__":

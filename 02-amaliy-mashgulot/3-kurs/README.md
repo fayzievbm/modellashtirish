@@ -8,7 +8,7 @@ Jadvaldagi misolni tanlang va tegishli Python faylini yuklab oling. Word faylida
 
 | Misol | Hisoblash usuli | Kirish | Namuna | Natija |
 | --- | --- | --- | ---: | --- |
-| [1. To‘lqin kechikishini regressiya bilan ifodalash](01_signal.py) | Eng kichik kvadratlar | Masofa, m | `15` | Kechikish, s — 3.308621 |
+| [1. To‘lqin kechikishini regressiya bilan ifodalash](01_signal.py) | Eng kichik kvadratlar | Masofa, m | `15` | Yetib kelish vaqti, s — 3.308621 |
 | [2. Kvadratik kalibrlashdan teskari xaritaga](02_datchik.py) | Oraliqni teng ikkiga bo‘lish | Signal, V | `4` | Harorat, °C — 50 |
 | [3. Bo‘lakli tarifning uzluksizligi](03_bolak.py) | Kramer formulasi va qoldiq | Chegara, m³ | `7` | Ikkinchi stavka, ming so‘m/m³ — 6 |
 | [4. To‘yingan teskari aloqa algoritmi](04_rekursiya.py) | Rekurrent hisob | Qadam raqami | `6` | Holat — 3.989069 |

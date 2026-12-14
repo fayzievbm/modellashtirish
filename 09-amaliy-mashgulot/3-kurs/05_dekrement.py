@@ -1,4 +1,4 @@
-"""9-amaliy mashg‘ulot, 5-misol. Kuzatuvlardan so‘nish dekrementi.
+"""9-amaliy mashg‘ulot, 5-misol. Kuzatuvlardan so‘nish sur’atini baholash.
 
 Kirish x — vaqt, s. Natija — logarifmik amplituda.
 Python 3 standart kutubxonasi yetarli.
@@ -27,10 +27,14 @@ def hisobla(x):
 
 
 def tekshir(x):
-    print("a va b:", mosla(DATA))
-    r = [v-hisobla(t) for t, v in DATA]
-    print("Qoldiqlar:", r)
-    print("Qoldiqlar kvadratlari yig‘indisi:", sum(i*i for i in r))
+    a, b = mosla(DATA)
+    r = [v - hisobla(t) for t, v in DATA]
+    print(f"Eng kichik kvadratlar usuli. a = {a:.10g}, b = {b:.10g}")
+    # Logarifmik dekrement βT bo‘lib, uni topish uchun davr ham kerak.
+    print(f"So‘nish sur’ati β (1/s) = {-b:.10g}")
+    print("Qoldiqlar:", [round(v, 10) for v in r])
+    print(f"Qoldiqlar kvadratlari yig‘indisi = {sum(v*v for v in r):.10g}")
+    print(f"Normal tenglamalar qoldiqlari = {sum(r):.3g}, {sum(belgi(t)*e for (t, _), e in zip(DATA, r)):.3g}")
 
 
 if __name__ == "__main__":

@@ -27,10 +27,16 @@ def hisobla(x):
 
 
 def tekshir(x):
-    print("a va b:", mosla(DATA))
-    r = [v-hisobla(t) for t, v in DATA]
-    print("Qoldiqlar:", r)
-    print("Qoldiqlar kvadratlari yig‘indisi:", sum(i*i for i in r))
+    a, b = mosla(DATA)
+    r = [v - hisobla(t) for t, v in DATA]
+    print(f"Eng kichik kvadratlar usuli. a = {a:.10g}, b = {b:.10g}")
+    print(f"Kunlik sarf (kg/kun) = 25 − b = {25 - b:.10g}")
+    for t, y in DATA:
+        if t == x:
+            print(f"Kuzatuv va model ayirmasi (kg) = {y - hisobla(x):.10g}")
+    print("Qoldiqlar:", [round(v, 10) for v in r])
+    print(f"Qoldiqlar kvadratlari yig‘indisi = {sum(v*v for v in r):.10g}")
+    print(f"Normal tenglamalar qoldiqlari = {sum(r):.3g}, {sum(belgi(t)*e for (t, _), e in zip(DATA, r)):.3g}")
 
 
 if __name__ == "__main__":

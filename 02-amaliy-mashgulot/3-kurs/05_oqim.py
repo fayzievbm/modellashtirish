@@ -3,17 +3,19 @@
 Kirish x — so‘nish, 1/soat. Natija — hajm, m³.
 Python 3 standart kutubxonasi yetarli.
 """
-from math import exp, pi, sin
+import math
 
 
 def f(t, x):
-    return 10*exp(-x*t)*(1+.2*sin(pi*t))
+    return 10*math.exp(-x*t)*(1+.2*math.sin(math.pi*t))
 
 
 def integral(x, n=256, usul="Simpson"):
     a, b = 0,4
-    if n <= 0 or n % 2:
-        raise ValueError("Juft va musbat n tanlang")
+    if usul not in ("Simpson", "T", "Trapetsiya"):
+        raise ValueError("Usul sifatida Simpson yoki T (trapetsiya) ni tanlang.")
+    if not isinstance(n, int) or n <= 0 or (usul == "Simpson" and n % 2):
+        raise ValueError("n musbat butun son bo‘lsin. Simpson usuli uchun juft n zarur.")
     h = (b-a)/n
     s = f(a, x) + f(b, x)
     for k in range(1, n):
@@ -27,8 +29,14 @@ def hisobla(x):
 
 
 def tekshir(x):
-    for n in (4, 8, 16, 32, 64):
-        print("n, trapetsiya, Simpson:", n, integral(x, n, "T"), integral(x, n))
+    natija = hisobla(x)
+    # x = 0 da tebranuvchi had ikki to‘liq davrda qisqaradi.
+    hajm = 40 if x == 0 else -math.expm1(-4 * x) * (10 / x + 2 * math.pi / (x*x + math.pi**2))
+    print(f"Aniq hajm (m³) = {hajm:.10g}")
+    print("n        Trapetsiya          Simpson")
+    for n in (4, 8, 16, 32, 64, 256):
+        print(f"{n:3d}  {integral(x, n, 'T'):16.10g}  {integral(x, n):16.10g}")
+    print(f"Runge bahosi (S₁₆) = {abs(integral(x, 16) - integral(x, 8)) / 15:.6g}")
 
 
 if __name__ == "__main__":

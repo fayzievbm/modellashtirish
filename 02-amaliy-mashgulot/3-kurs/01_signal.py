@@ -1,6 +1,6 @@
 """2-amaliy mashg‘ulot, 1-misol. To‘lqin kechikishini regressiya bilan ifodalash.
 
-Kirish x — masofa, m. Natija — kechikish, s.
+Kirish x — masofa, m. Natija — yetib kelish vaqti, s.
 Python 3 standart kutubxonasi yetarli.
 """
 
@@ -27,17 +27,21 @@ def hisobla(x):
 
 
 def tekshir(x):
-    print("a va b:", mosla(DATA))
-    r = [v-hisobla(t) for t, v in DATA]
-    print("Qoldiqlar:", r)
-    print("Qoldiqlar kvadratlari yig‘indisi:", sum(i*i for i in r))
+    a, b = mosla(DATA)
+    r = [v - hisobla(t) for t, v in DATA]
+    print(f"Eng kichik kvadratlar usuli. a = {a:.10g}, b = {b:.10g}")
+    print(f"Boshlang‘ich kechikish (s) = {a:.10g}")
+    print(f"To‘lqin tezligi (m/s) = {1 / b:.10g}")
+    print("Qoldiqlar:", [round(v, 10) for v in r])
+    print(f"Qoldiqlar kvadratlari yig‘indisi = {sum(v*v for v in r):.10g}")
+    print(f"Normal tenglamalar qoldiqlari = {sum(r):.3g}, {sum(belgi(t)*e for (t, _), e in zip(DATA, r)):.3g}")
 
 
 if __name__ == "__main__":
     x = 15
     print(f"Masofa, m: {x:g}")
-    print(f"Kechikish, s: {hisobla(x):.10g}")
+    print(f"Yetib kelish vaqti, s: {hisobla(x):.10g}")
     tekshir(x)
-    print("\nMasofa, m  |  Kechikish, s")
+    print("\nMasofa, m  |  Yetib kelish vaqti, s")
     for qiymat in [0, 5, 10, 15, 20, 25, 30]:
         print(f"{qiymat:12g}  {hisobla(qiymat):16.10g}")

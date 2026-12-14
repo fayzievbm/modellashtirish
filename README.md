@@ -1,0 +1,31 @@
+# Matematik modellashtirish · 3-kurs
+
+## 1-qism · 5-semestr
+
+Jadvaldagi mavzu nomi mashg‘ulot papkasini ochadi. 1–5 raqamlari Word qo‘llanmasidagi yechilgan misollar tartibida bevosita Python dasturlariga olib boradi. Har bir mashg‘ulotning joriy dasturlari `3-kurs` papkasida.
+
+| № | Amaliy mashg‘ulot | Misollar |
+| --- | --- | --- |
+| 01 | [Model va modellashtirish tushunchalari](01-amaliy-mashgulot/3-kurs/README.md) | [1](01-amaliy-mashgulot/3-kurs/01_zaxira.py) · [2](01-amaliy-mashgulot/3-kurs/02_zichlik.py) · [3](01-amaliy-mashgulot/3-kurs/03_safar.py) · [4](01-amaliy-mashgulot/3-kurs/04_idish.py) · [5](01-amaliy-mashgulot/3-kurs/05_yomgir.py) |
+| 02 | [Matematik modelni ifodalash shakllari va qurish usullari](02-amaliy-mashgulot/3-kurs/README.md) | [1](02-amaliy-mashgulot/3-kurs/01_signal.py) · [2](02-amaliy-mashgulot/3-kurs/02_datchik.py) · [3](02-amaliy-mashgulot/3-kurs/03_bolak.py) · [4](02-amaliy-mashgulot/3-kurs/04_rekursiya.py) · [5](02-amaliy-mashgulot/3-kurs/05_oqim.py) |
+| 03 | [Tabiatning fundamental qonunlaridan matematik model tuzish](03-amaliy-mashgulot/3-kurs/README.md) | [1](03-amaliy-mashgulot/3-kurs/01_qarshilik.py) · [2](03-amaliy-mashgulot/3-kurs/02_prujina.py) · [3](03-amaliy-mashgulot/3-kurs/03_suyuqlik.py) · [4](03-amaliy-mashgulot/3-kurs/04_sovish.py) · [5](03-amaliy-mashgulot/3-kurs/05_zanjir.py) |
+| 04 | [Variatsion prinsiplar yordamida masalalar yechish](04-amaliy-mashgulot/3-kurs/README.md) | [1](04-amaliy-mashgulot/3-kurs/01_ferma.py) · [2](04-amaliy-mashgulot/3-kurs/02_rits.py) · [3](04-amaliy-mashgulot/3-kurs/03_uzunlik.py) · [4](04-amaliy-mashgulot/3-kurs/04_ekstremal.py) · [5](04-amaliy-mashgulot/3-kurs/05_tugun.py) |
+| 05 | [Massa va impulsning saqlanish qonunlari asosida matematik modellar tuzish](05-amaliy-mashgulot/3-kurs/README.md) | [1](05-amaliy-mashgulot/3-kurs/01_aralashma.py) · [2](05-amaliy-mashgulot/3-kurs/02_tizim.py) · [3](05-amaliy-mashgulot/3-kurs/03_oqim.py) · [4](05-amaliy-mashgulot/3-kurs/04_ajralish.py) · [5](05-amaliy-mashgulot/3-kurs/05_tayanch.py) |
+| 06 | [Energiyaning saqlanish qonuni asosida matematik modellar tuzish](06-amaliy-mashgulot/3-kurs/README.md) | [1](06-amaliy-mashgulot/3-kurs/01_prujina.py) · [2](06-amaliy-mashgulot/3-kurs/02_mayatnik.py) · [3](06-amaliy-mashgulot/3-kurs/03_isitish.py) · [4](06-amaliy-mashgulot/3-kurs/04_sterjen.py) · [5](06-amaliy-mashgulot/3-kurs/05_devor.py) |
+| 07 | [Harakat miqdorining saqlanish qonuni asosida modellar tuzish](07-amaliy-mashgulot/3-kurs/README.md) | [1](07-amaliy-mashgulot/3-kurs/01_urilish.py) · [2](07-amaliy-mashgulot/3-kurs/02_impuls.py) · [3](07-amaliy-mashgulot/3-kurs/03_yigish.py) · [4](07-amaliy-mashgulot/3-kurs/04_boglanish.py) · [5](07-amaliy-mashgulot/3-kurs/05_qaytish.py) |
+| 08 | [Mexanik modellarni variatsion prinsip va saqlanish qonunlaridan keltirib chiqarish](08-amaliy-mashgulot/3-kurs/README.md) | [1](08-amaliy-mashgulot/3-kurs/01_mayatnik.py) · [2](08-amaliy-mashgulot/3-kurs/02_orbita.py) · [3](08-amaliy-mashgulot/3-kurs/03_massa.py) · [4](08-amaliy-mashgulot/3-kurs/04_ta_sir.py) · [5](08-amaliy-mashgulot/3-kurs/05_spektr.py) |
+| 09 | [Ayrim mexanik sistemalarning modellari](09-amaliy-mashgulot/3-kurs/README.md) | [1](09-amaliy-mashgulot/3-kurs/01_majburiy.py) · [2](09-amaliy-mashgulot/3-kurs/02_modalar.py) · [3](09-amaliy-mashgulot/3-kurs/03_kritik.py) · [4](09-amaliy-mashgulot/3-kurs/04_tor.py) · [5](09-amaliy-mashgulot/3-kurs/05_dekrement.py) |
+| 10 | [Izolyatsiyalangan populyatsiyalar soni dinamikasi](10-amaliy-mashgulot/3-kurs/README.md) | [1](10-amaliy-mashgulot/3-kurs/01_maltus.py) · [2](10-amaliy-mashgulot/3-kurs/02_logistika.py) · [3](10-amaliy-mashgulot/3-kurs/03_umumlashgan.py) · [4](10-amaliy-mashgulot/3-kurs/04_sigim.py) · [5](10-amaliy-mashgulot/3-kurs/05_diskret.py) |
+| 11 | [Populyatsiyalarning turlararo raqobati va o‘zaro ta’siri](11-amaliy-mashgulot/3-kurs/README.md) | [1](11-amaliy-mashgulot/3-kurs/01_izoklina.py) · [2](11-amaliy-mashgulot/3-kurs/02_dinamika.py) · [3](11-amaliy-mashgulot/3-kurs/03_ustunlik.py) · [4](11-amaliy-mashgulot/3-kurs/04_mutualizm.py) · [5](11-amaliy-mashgulot/3-kurs/05_hamkorlik.py) |
+| 12 | [Raqobat modellari. Yirtqich–o‘lja, davlatlararo qurollanish poygasi va ikki armiya modeli](12-amaliy-mashgulot/3-kurs/README.md) | [1](12-amaliy-mashgulot/3-kurs/01_lotka.py) · [2](12-amaliy-mashgulot/3-kurs/02_sigim.py) · [3](12-amaliy-mashgulot/3-kurs/03_richardson.py) · [4](12-amaliy-mashgulot/3-kurs/04_farq.py) · [5](12-amaliy-mashgulot/3-kurs/05_simmetriya.py) |
+| 13 | [Raqobatning ayrim matematik modellariga doir masalalar](13-amaliy-mashgulot/3-kurs/README.md) | [1](13-amaliy-mashgulot/3-kurs/01_kurno.py) · [2](13-amaliy-mashgulot/3-kurs/02_moslashuv.py) · [3](13-amaliy-mashgulot/3-kurs/03_xarajat.py) · [4](13-amaliy-mashgulot/3-kurs/04_bozor.py) · [5](13-amaliy-mashgulot/3-kurs/05_resurs.py) |
+| 14 | [Epidemiya tarqalishining matematik modeli](14-amaliy-mashgulot/3-kurs/README.md) | [1](14-amaliy-mashgulot/3-kurs/01_sir.py) · [2](14-amaliy-mashgulot/3-kurs/02_choqqi.py) · [3](14-amaliy-mashgulot/3-kurs/03_chegara.py) · [4](14-amaliy-mashgulot/3-kurs/04_tiklanish.py) · [5](14-amaliy-mashgulot/3-kurs/05_almashinuv.py) |
+| 15 | [Matematik modellashtirishda analogiya](15-amaliy-mashgulot/3-kurs/README.md) | [1](15-amaliy-mashgulot/3-kurs/01_issiqlik.py) · [2](15-amaliy-mashgulot/3-kurs/02_rlc.py) · [3](15-amaliy-mashgulot/3-kurs/03_tarmoq.py) · [4](15-amaliy-mashgulot/3-kurs/04_teskari.py) · [5](15-amaliy-mashgulot/3-kurs/05_gidravlika.py) |
+| 16 | [Matematik modellashtirishda o‘rtachalashtirish usuli. Diskret modellarga o‘tish](16-amaliy-mashgulot/3-kurs/README.md) | [1](16-amaliy-mashgulot/3-kurs/01_ortacha.py) · [2](16-amaliy-mashgulot/3-kurs/02_qatlam.py) · [3](16-amaliy-mashgulot/3-kurs/03_eyler.py) · [4](16-amaliy-mashgulot/3-kurs/04_issiqlik.py) · [5](16-amaliy-mashgulot/3-kurs/05_modalar.py) |
+
+## Dasturdan foydalanish
+
+1. Misol raqamini bosing yoki qo‘llanmadagi QR kodni skanerlang.
+2. Python faylini yuklab oling. Python 3 standart kutubxonasi yetarli.
+3. Faylni IDLE orqali ishga tushirish uchun F5 tugmasini bosing.
+4. Natijani qo‘llanmadagi qiymat bilan solishtiring. Keyin mustaqil mashq uchun parametrni o‘zgartiring.

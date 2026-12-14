@@ -1,61 +1,25 @@
 # 7-amaliy mashg‘ulot. Harakat miqdorining saqlanish qonuni asosida modellar tuzish
 
+[Mashg‘ulotlar ro‘yxati](../../README.md) · Matematik modellashtirish · 3-kurs · 1-qism
+
 Yopiq tizim va tashqi impuls ta’siridagi tizimni farqlash, tezliklarning yo‘nalishini hisobga olish.
 
-Har bir fayl alohida ishlaydi. Python 3 standart kutubxonasi yetarli. Kerakli dasturni yuklab, IDLE muharririda F5 ni bosing yoki terminalda quyidagi buyruqni bajaring.
+Jadvaldagi misolni tanlang va tegishli Python faylini yuklab oling. Word faylidagi QR kodlar ham shu dasturlarni ochadi.
+
+| Misol | Hisoblash usuli | Kirish | Namuna | Natija |
+| --- | --- | --- | ---: | --- |
+| [1. Qisman elastik urilish va energiya yo‘qotilishi](01_urilish.py) | Kramer formulasi va qoldiq | Tiklanish koeffitsiyenti | `0.6` | Birinchi tezlik, m/s — 0.8 |
+| [2. Vaqt bo‘yicha taqsimlangan kuch impulsi](02_impuls.py) | Simpson va trapetsiya usullari | So‘nish, 1/s | `0.4` | Impuls, N·s — 2.069853 |
+| [3. O‘zgaruvchan massali aravacha](03_yigish.py) | Eyler va Runge–Kutta usullari | Vaqt, s | `3` | Tezlik, m/s — 1.976424 |
+| [4. Ichki kuchlar va nisbiy harakat](04_boglanish.py) | Sistemani Runge–Kutta usuli bilan integrallash | Vaqt, s | `0.9` | Nisbiy siljish, m — -0.02299703 |
+| [5. Takroriy qaytishlarda tezlik xaritasi](05_qaytish.py) | Rekurrent hisob | Urilish raqami | `3` | Tezlik moduli, m/s — 3.533689 |
+
+## Ishga tushirish
+
+Python 3 standart kutubxonasi yetarli. Faylni IDLE muharririda ochib, F5 tugmasini bosing. Terminalda fayl saqlangan papkaga kirib, masalan, quyidagi buyruqni bajaring.
 
 ```bash
 python 01_urilish.py
 ```
 
-Birinchi natija yechilgan misolga tegishli. So‘ng grafik uchun yetti nuqta hisoblanadi. Yangi qiymatni sinash uchun `hisobla(x)` funksiyasiga beriladigan sonni almashtiring.
-
-## 1. [Qisman elastik urilish va energiya yo‘qotilishi](01_urilish.py)
-
-3 va 2 kg aravachalar 4 va −1 m/s tezliklarda yaqinlashadi. Tiklanish koeffitsiyenti 0,6. Urilishdan keyingi tezliklarni aniqlang.
-
-**Kirish** — tiklanish koeffitsiyenti. **Natija** — birinchi tezlik, m/s.
-
-Namuna uchun `x = 0.6`. Hisob natijasi **0,8**.
-
-Tekshiruv natijalarini Word faylidagi hisoblar bilan taqqoslang.
-
-## 2. [Vaqt bo‘yicha taqsimlangan kuch impulsi](02_impuls.py)
-
-2 kg aravachaga ikki sekund davomida F=12e^{−0,4t}#sin#(πt) N kuch ta’sir qiladi. Natijaviy impulsni toping.
-
-**Kirish** — so‘nish, 1/s. **Natija** — impuls, n·s.
-
-Namuna uchun `x = 0.4`. Hisob natijasi **2,0699**.
-
-Tekshiruv natijalarini Word faylidagi hisoblar bilan taqqoslang.
-
-## 3. [O‘zgaruvchan massali aravacha](03_yigish.py)
-
-Massasi 5 kg aravacha 4 m/s da yurib, vertikal tushayotgan donni sekundiga 1 kg dan yig‘adi. Gorizontal qarshilik −0,5u N. 3 s dagi tezlikni toping.
-
-**Kirish** — vaqt, s. **Natija** — tezlik, m/s.
-
-Namuna uchun `x = 3`. Hisob natijasi **1,9764**.
-
-Tekshiruv natijalarini Word faylidagi hisoblar bilan taqqoslang.
-
-## 4. [Ichki kuchlar va nisbiy harakat](04_boglanish.py)
-
-1 va 2 kg yuklarni 4 N/m prujina hamda 1 kg/s so‘ndirgich bog‘laydi. Nisbiy cho‘zilish 0,2 m, tezliklar teng. 0,9 s dagi cho‘zilishni toping.
-
-**Kirish** — vaqt, s. **Natija** — nisbiy siljish, m.
-
-Namuna uchun `x = 0.9`. Hisob natijasi **−0,023**.
-
-Tekshiruv natijalarini Word faylidagi hisoblar bilan taqqoslang.
-
-## 5. [Takroriy qaytishlarda tezlik xaritasi](05_qaytish.py)
-
-Koptokning birinchi tushish tezligi 8 m/s. Tiklanish koeffitsiyenti 0,9/(1+0,03u). Havo qarshiligini hisobga olmay, uch qaytishdan keyingi tezlikni toping.
-
-**Kirish** — urilish raqami. **Natija** — tezlik moduli, m/s.
-
-Namuna uchun `x = 3`. Hisob natijasi **3,5337**.
-
-Tekshiruv natijalarini Word faylidagi hisoblar bilan taqqoslang.
+Dastlab asosiy masalaning natijasi, keyin tekshiruv va grafik uchun yettita qiymat chiqariladi. Yangi hisob uchun dastur oxiridagi `x` qiymatini o‘zgartiring. Kasrni Python dasturida nuqta bilan yozing. Natijalarni solishtirganda oraliq qiymatlarni yaxlitlamang.
